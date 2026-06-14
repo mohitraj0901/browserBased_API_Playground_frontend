@@ -1,0 +1,22 @@
+/* Global reset */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+* { box-sizing: border-box; }
+
+/* ---------------------------------------------------------------
+   The friend's App.jsx uses a handful of Tailwind utility classes
+   (flex, flex-col, items-center, flex-wrap, gap-*) alongside inline
+   styles. Instead of pulling in the whole Tailwind build toolchain,
+   we define just those few classes here. Build stays simple and
+   deploys cleanly on Vercel as a plain Vite app.
+   --------------------------------------------------------------- */
+.flex        { display: flex; }
+.flex-col    { flex-direction: column; }
+.items-center{ align-items: center; }
+.flex-wrap   { flex-wrap: wrap; }
+.gap-1 { gap: 4px; }
+.gap-2 { gap: 8px; }
+.gap-3 { gap: 12px; }
