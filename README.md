@@ -33,7 +33,7 @@ React · Vite · JavaScript · deployed on **Vercel**
 npm install
 npm run dev        # http://localhost:5173
 ```
-- App: https://browserbasedapiplayground.vercel.app
+- App: https://browser-based-api-playground-fronte-seven.vercel.app/
 
 ## Tech
 React · Vite · JavaScript · deployed on Vercel
